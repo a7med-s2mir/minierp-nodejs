@@ -1,5 +1,7 @@
 # MiniERP
 
+**Live demo:** https://minierp-nodejs.onrender.com (free hosting: the first load after idle can take about 30 seconds, and the data resets to the seed data when the service restarts).
+
 A small ERP demo: inventory, customers, sales invoices and a dashboard.
 
 > **Demo / personal project by Ahmed Samir. Not client work.** It uses sample data and has no login, so do not put real business data in it.
