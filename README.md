@@ -4,7 +4,7 @@ A small ERP demo: inventory, customers, sales invoices and a dashboard.
 
 > **Demo / personal project by Ahmed Samir. Not client work.** It uses sample data and has no login, so do not put real business data in it.
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.svg)
 
 ## Features
 - Products with SKU, price, stock and a minimum-stock alert
