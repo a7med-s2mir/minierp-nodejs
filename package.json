@@ -1,0 +1,14 @@
+{
+  "name": "minierp",
+  "version": "1.0.0",
+  "description": "Small ERP demo: inventory, customers and sales invoices (Node.js, Express, SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT",
+  "dependencies": { "express": "^4.21.2" }
+}
